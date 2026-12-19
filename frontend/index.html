@@ -14,6 +14,7 @@
             <p class="subheader">You have 15 minutes</p>
             <p class="instruction">Find the exit</p>
             <button id="btn-start" class="btn btn-primary">Enter</button>
+            <p id="start-error" class="start-error"></p>
         </section>
         <section id="game-screen" class="page">
             <header class="top-bar">
@@ -21,23 +22,7 @@
                 <div id="locks" class="locks">🔒 🔒 🔒 🔒 </div>
             </header>
             <p class="intro">You wake up in a dark room. <em>Four locks stand between you and freedom.</em></p>
-            <section class="room-grid">
-                <button class="object" data-object="painting">
-                    <span class="object-icon">🖼️</span>
-                    <span class="object-label">Painting</span>
-                </button>
-                <button class="object" data-object="computer">
-                    <span class="object-icon">🖥️</span>
-                    <span class="object-label">Computer</span>
-                </button>
-                <button class="object" data-object="note">
-                    <span class="object-icon">📜</span>
-                    <span class="object-label">Note</span>
-                </button>
-                <button class="object" data-object="box">
-                    <span class="object-icon">📦</span>
-                    <span class="object-label">Box</span>
-                </button>
+            <section class="room-grid" id="game-grid">
                 <button class="object object-wide" data-object="door" id="exit-door">
                     <span class="object-icon">🚪</span>
                     <span class="object-label">Exit</span>
